@@ -1,5 +1,6 @@
 # VisualForge
-<img src="img/logo.png" alt="" style="display: inline-block; align-self='center' " />
+<img src="img/logo.png" alt="Logo"
+     style="display: block; margin: 20px auto;  width: 100%; height: auto; object-fit: contain;">
 ## Hallgató: Vándor Bálint Kristóf    ###Platform:  reszponzív web
 ## Figma tervfájl: https://www.figma.com/design/pKQRzWjZuExbn0LxNA0WAt/VisualForge?node-id=0-1&t=znUhkka64rodFEis-1
 ## FigJam kutatási tábla: https://www.figma.com/board/Wh6Vxzo9zTr7A7KN4e6C1c/Untitled?node-id=0-1&t=plbQfNssVIBGIHkI-1
