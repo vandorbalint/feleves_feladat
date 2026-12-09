@@ -10,12 +10,12 @@
 **-Gyártás Előkészités**
 
 **-Gyártáselőkésziités**
-    **-Profil**
+**-Profil**
 
-         **- Profilom**
+   **--Profilom**
 
-         **- saját munkaterület**
+  **--saját munkaterület**
 
-         **- Beálitások**
+ **--Beálitások**
 
-          **-Kijelentkezés**
+ **--Kijelentkezés**
